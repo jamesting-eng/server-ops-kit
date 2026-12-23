@@ -1,0 +1,12 @@
+name: server-ops-kit
+version: 1.0.0
+description: "Reusable de-identified Linux server operations kit with full source: proxy, TLS, concurrency, database tuning, backup/restore, monitoring, alerting and one-command rollout."
+category: dev-tools
+author: generic
+license: MIT
+platforms:
+  - 'linux'
+requirements:
+  - 'Ubuntu 24.04 (or compatible systemd distro)'
+  - 'HAProxy 2.8 / nginx 1.24 / PostgreSQL 17 / PostgREST 16.7'
+  - 'Python 3.10+ for the COS uploader and render helper'

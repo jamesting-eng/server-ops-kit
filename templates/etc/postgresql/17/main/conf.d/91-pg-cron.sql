@@ -1,0 +1,4 @@
+-- Scheduled database maintenance jobs (template; replace function names with your own).
+-- Install as postgres superuser after creating the tick functions.
+-- select cron.schedule('health_tick', '*/10 * * * *', $$select public.your_tick_function()$$);
+-- Verify with: select jobid, schedule, command from cron.job;

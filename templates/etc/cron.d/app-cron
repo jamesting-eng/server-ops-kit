@@ -1,0 +1,8 @@
+# <APP> scheduled jobs - every line keeps a # <APP>: marker for runtime-manifest-check.sh
+# Adjust paths and schedules to your own deployment.
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+
+*/5 * * * * root /opt/<APP>/scripts/health-check.sh >> /var/log/<APP>/health.log 2>&1 # <APP>:health-check
+17 3 * * * root /opt/<APP>/scripts/db-backup.sh >> /var/log/<APP>/db-backup.log 2>&1 # <APP>:db-backup
+*/5 * * * * root /opt/<APP>/scripts/cert-check.sh >> /var/log/<APP>/cert.log 2>&1 # <APP>:cert-check
