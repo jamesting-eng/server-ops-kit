@@ -1,8 +1,8 @@
 ---
 name: server-ops-kit
 slug: server-ops-kit
-displayName: Server Ops Kit
-version: "1.0.1"
+displayName: Server Operations Handbook
+version: "1.0.2"
 summary: Reusable de-identified Linux server operations kit with full source - reverse proxy, TLS gateway, concurrency and file descriptors, database tuning, backup/restore, monitoring, alerting, runtime-path checks and one-command rollout.
 license: CC-BY-NC-4.0
 tags:
@@ -32,7 +32,7 @@ read_when:
   - 'Debugging systemd file-descriptor limits, proxy headers/logs or CRLF certificate/key errors'
 ---
 
-# Server Ops Kit
+# Server Operations Handbook
 
 > Field-tested on a small Linux host with a TLS-terminating proxy, a loopback reverse proxy, a REST layer and a relational database. Every config and script is kept verbatim in `templates/` — de-identified, with source intact. Hardware sizes, ports and retention days are illustrative defaults. **Local build only, not published.**
 
