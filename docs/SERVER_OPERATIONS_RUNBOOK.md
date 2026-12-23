@@ -107,3 +107,5 @@ bash /opt/<APP>/scripts/baseline-check.sh
 ## 11. 磁盘与日志卫生
 
 - logrotate 管理代理与业务日志；只按精确白名单清理历史临时文件，保留回滚/备份/清单；删除前逐条记录，删后复验 cron 标记与健康巡检。
+
+许可协议：CC BY-NC 4.0（署名-非商业性使用，禁止商用），详见 LICENSE.txt / LICENSE。

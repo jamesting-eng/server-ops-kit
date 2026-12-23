@@ -2,9 +2,9 @@
 name: server-ops-kit
 slug: server-ops-kit
 displayName: Server Ops Kit
-version: "1.0.0"
+version: "1.0.1"
 summary: Reusable de-identified Linux server operations kit with full source - reverse proxy, TLS gateway, concurrency and file descriptors, database tuning, backup/restore, monitoring, alerting, runtime-path checks and one-command rollout.
-license: MIT
+license: CC-BY-NC-4.0
 tags:
   - 'linux'
   - 'nginx'
@@ -35,6 +35,8 @@ read_when:
 # Server Ops Kit
 
 > Field-tested on a small Linux host with a TLS-terminating proxy, a loopback reverse proxy, a REST layer and a relational database. Every config and script is kept verbatim in `templates/` — de-identified, with source intact. Hardware sizes, ports and retention days are illustrative defaults. **Local build only, not published.**
+
+Licensed under CC BY-NC 4.0 - non-commercial use only, attribution required. See LICENSE.
 
 ## 1. Reuse in 3 steps (the actual commands)
 
