@@ -2,7 +2,7 @@
 name: server-ops-kit
 slug: server-ops-kit
 displayName: Server Operations Handbook
-version: "1.0.5"
+version: "1.0.6"
 summary: Reusable de-identified Linux server operations kit with full source - reverse proxy, TLS gateway, concurrency and file descriptors, database tuning, backup/restore, monitoring, alerting, runtime-path checks and one-command rollout.
 license: CC-BY-NC-4.0
 tags:

@@ -1,5 +1,5 @@
 name: server-ops-kit
-version: 1.0.5
+version: 1.0.6
 description: "Reusable de-identified Linux server operations kit with full source: proxy, TLS, concurrency, database tuning, backup/restore, monitoring, alerting and one-command rollout."
 category: dev-tools
 author: generic
