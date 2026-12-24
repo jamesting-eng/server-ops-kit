@@ -94,7 +94,7 @@ count_5xx() {
 
 ngx_5xx=0
 ngx_observable=0
-for f in /var/log/nginx/access.log /var/log/nginx/<APP>-db.access.log; do
+for f in /var/log/nginx/access.log "/var/log/nginx/<APP>-db.access.log"; do
   if [ -r "${f}" ]; then
     ngx_observable=1
     ngx_5xx=$((ngx_5xx + $(count_5xx "${f}")))

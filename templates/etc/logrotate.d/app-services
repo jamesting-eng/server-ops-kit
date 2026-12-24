@@ -1,19 +1,32 @@
 /var/log/haproxy.log {
     daily
-    rotate 14
+    rotate 30
     compress
     delaycompress
     missingok
     notifempty
     sharedscripts
     postrotate
-        systemctl reload rsyslog >/dev/null 2>&1 || true
+        systemctl restart rsyslog >/dev/null 2>&1 || true
+    endscript
+}
+
+/var/log/<APP>-scrape.log {
+    daily
+    rotate 30
+    compress
+    delaycompress
+    missingok
+    notifempty
+    sharedscripts
+    postrotate
+        systemctl restart rsyslog >/dev/null 2>&1 || true
     endscript
 }
 
 /var/log/<APP>/*.log {
     daily
-    rotate 14
+    rotate 30
     compress
     delaycompress
     missingok
